@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Training data / datasets (huge)
+data/
+
+# Model cache
+*.pt
+*.bin
+*.safetensors
+.cache/
+
+# Streamlit
+ui/streamlit.log
+.streamlit/
+
+# Local config / overrides
+ui/.compartment_overrides.json
+
+# Screenshots
+screenshots/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.*
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Legacy / duplicate folders tracked by old staging
+backend/__pycache__/
+dashboard/__pycache__/
+config/
